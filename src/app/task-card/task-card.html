@@ -1,0 +1,7 @@
+<p>task-card works!</p>
+<div style="border: 1px solid #ccc; padding: 10px; margin: 5px;">
+  <p>{{ task.id }} — {{ task.title }} -  {{ task.completed }}</p>
+  <p>{{ task.completed ? 'Completed ✅' : 'Pending ⏳' }}</p>
+  <button (click)="onDelete()">Delete 🗑️</button>
+
+</div>
